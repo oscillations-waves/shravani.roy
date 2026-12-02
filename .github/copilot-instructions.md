@@ -1,5 +1,7 @@
 # Copilot Instructions — shravani.roy
 
+Follow the shared [repository guidance](../AGENTS.md), including the approval required before committing and the authorization required before pushing.
+
 ## Who this is
 
 Personal blog and portfolio of **Shravani Roy**, Senior Software Engineer at Progress Chef.
@@ -130,7 +132,7 @@ When helping with this blog, keep these improvement directions in mind:
 2. Follow the frontmatter schema above
 3. To publish, set `draft: false` and move the post to `published/src/content/blog/<slug>/index.md` with any article-relative images
 4. Run `node scripts/prepare-content.mjs` from the public site checkout to preview the prepared copy
-5. Commit and push blog and photo changes in the private content repository
+5. Review blog and photo changes in the private content repository and follow the [commit and push approval instructions](../instructions.md#review-before-committing).
 
 ### Adding a new project
 1. Create `src/content/projects/<slug>/index.md`
@@ -146,8 +148,7 @@ When helping with this blog, keep these improvement directions in mind:
 ## Related project
 
 **askMyBlog** (`../askMyBlog`) — a RAG-powered chat interface that answers questions about blog posts.
-Stack: Astro SSR + SolidJS + Google Gemini (`text-embedding-004` + `gemini-1.5-flash`) + SQLite + sqlite-vec.
-When new blog posts are published, run `npm run index` in askMyBlog to re-embed them.
+See [Deployment and RSS](../instructions.md#deployment-and-rss) for how the service finds published blog posts.
 
 ---
 
